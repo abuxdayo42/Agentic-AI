@@ -1,0 +1,12 @@
+{
+    "registration_rules": [
+        "All prerequisites must be passed.",
+        "Students with registration holds cannot register.",
+        "Courses must be available in the current semester.",
+        "A student cannot register for a course already completed.",
+        "Students with a CGPA below the minimum cannot register for 400-level courses."
+    ],
+    "min_cgpa_for_400_level": 2.0,
+    "max_courses_per_semester": 5,
+    "failed_course_rule": "A failed course must be repeated before taking courses that need it as a prerequisite."
+}

@@ -1,0 +1,9 @@
+{
+  "CS101": {"name": "Programming Fundamentals", "credit_hours": 3, "available": true, "prerequisites": []},
+  "CS201": {"name": "Object Oriented Programming", "credit_hours": 3, "available": true, "prerequisites": ["CS101"]},
+  "CS301": {"name": "Data Structures", "credit_hours": 3, "available": true, "prerequisites": ["CS201"]},
+  "CS302": {"name": "Database Systems", "credit_hours": 3, "available": true, "prerequisites": ["CS201"]},
+  "CS401": {"name": "Advanced Algorithms", "credit_hours": 3, "available": true, "prerequisites": ["CS301"]},
+  "CS402": {"name": "Artificial Intelligence", "credit_hours": 3, "available": false, "prerequisites": ["CS301"]},
+  "CS403": {"name": "Software Engineering", "credit_hours": 3, "available": true, "prerequisites": ["CS302"]}
+}
