@@ -1,0 +1,25 @@
+inventory_tool = {
+    "type": "function",
+    "function": {
+        "name": "check_inventory",
+        "description": (
+            "Check whether a specified quantity of a product "
+            "is available in the inventory."
+        ),
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "product": {
+                    "type": "string",
+                    "description": "Name of the product."
+                },
+                "quantity": {
+                    "type": "integer",
+                    "description": "Required quantity."
+                }
+            },
+            "required": ["product", "quantity"],
+            "additionalProperties": False
+        }
+    }
+}
